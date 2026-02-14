@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RFC</title>
+</head>
+<body>
+    <!-- Aqui s puede hacer una barra de navegacion -->
+     <nav>
+        <a href="CURP.html">CURP</a>
+        <a href="direccion.html">Direccion</a>
+        <a href="suma.html">Suma</a>
+        <a href="entrevista.html">Entrevista</a>
+     </nav>
+    <div>
+        <h1>Formulario para RFC</h1>
+            <!-- Apellido paterno -->
+        <label for="apellidoPaterno">Apellido Paterno<input type="text" id="apellidoPaterno"></label>
+        <br>
+            <!-- Apellido materno -->
+        <label for="apellidoMaterno">Apellido Materno<input type="text" id="apellidoMaterno"></label>     
+        <br>
+        <!-- Nombre -->
+        <label for="nombre">Nombre<input type="text" id="nombre"></label>
+        <br>    
+            <!-- Año -->
+            <!-- Mes -->
+            <!-- Dia -->
+        <label for="fecha">Fecha de nacimiento<input type="date" id="fecha"></label>
+        <br>
+        <button onclick="enviarInformacionRFC()">Enviar</button>    
+    </div>
+    
+    
+    <script src="funciones.js"></script>
+</body>
+</html>

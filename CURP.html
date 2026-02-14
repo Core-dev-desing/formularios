@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CURP</title>
+</head>
+<body>
+    <!-- Aqui s puede hacer una barra de navegacion -->
+      <nav>
+        <a href="direccion.html">Direccion</a>
+        <a href="suma.html">Suma</a>
+        <a href="entrevista.html">Entrevista</a>
+        <a href="index.html">RFC</a>
+     </nav>
+
+    <div>
+        <h1>Formulario para RFC</h1>    
+            <!-- Apellido paterno -->
+        <label for="apellidoPaterno">Apellido Paterno<input type="text" id="apellidoPaterno"></label>
+        <br>
+            <!-- Apellido materno -->
+        <label for="apellidoMaterno">Apellido Materno<input type="text" id="apellidoMaterno"></label>     
+        <br>
+        <!-- Nombre -->
+        <label for="Nombre">Nombre<input type="text" id="Nombre"></label>
+        <br>    
+            <!-- Año -->
+            <!-- Mes -->
+            <!-- Dia -->
+        <label for="fecha">Fecha de nacimiento<input type="date" id="fecha"></label>
+        <br>
+            <!-- Sexo, Creo que esto seria mejor cambiarlo por radius -->
+        
+        Sexo
+        <br>    
+        
+        <fieldset>
+            <label for="sexo">
+                <p id="sexo">Hombre</p>
+                <input type="radio" id="sexo" value="H" name="sexo">
+                </label>    
+            <br>
+            <label for="sexo">
+                <p id="sexo">Mujer</p>
+                <input type="radio" id="sexo" value="M" name="sexo">
+            </label>
+        </fieldset>    
+        <br>
+        
+            <!-- Lugar de nacimiento -->
+        <label for="lugar">
+            Lugar de nacimiento
+            <select name="" id="Estado">
+                <option value="Mx">México</option>
+                <option value="JA">Jalisco</option>
+            </select>
+        </label>
+        <br>
+
+        <button onclick="">Enviar</button>    
+        
+    </div>
+
+    <script src="funciones.js"></script>
+</body>
+</html>
